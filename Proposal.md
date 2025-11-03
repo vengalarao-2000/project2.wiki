@@ -1,3 +1,2 @@
 Project 2 Proposal PDF is attached below.
-[Project2_Proposal_V2.pdf](https://github.com/user-attachments/files/23060705/Project2_Proposal_V2.pdf)
-
+[Project 2 Proposal_Updated.pdf](https://github.com/user-attachments/files/23316193/Project.2.Proposal_Updated.pdf)
