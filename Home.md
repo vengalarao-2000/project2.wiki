@@ -1,4 +1,4 @@
-Welcome to the Project2Group3 wiki!
+Welcome to the Project2Group3 wiki!  
 CS 651
 
 Group members:  
